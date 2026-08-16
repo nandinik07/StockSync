@@ -1,5 +1,6 @@
 {
   "expo": {
+<<<<<<< HEAD
     "name": "StockSync PRO",
     "slug": "StockSync",
     "platforms": [
@@ -11,21 +12,44 @@
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "dark",
+=======
+    "name": "StockSync",
+    "slug": "StockSync",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+>>>>>>> 4673c9626303d6a918366814b4d8f526a0b83f6a
     "newArchEnabled": true,
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
+<<<<<<< HEAD
       "backgroundColor": "#0F172A"
+=======
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+>>>>>>> 4673c9626303d6a918366814b4d8f526a0b83f6a
     },
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
+<<<<<<< HEAD
         "backgroundColor": "#0F172A"
       },
       "edgeToEdgeEnabled": true,
       "permissions": [
         "android.permission.CAMERA",
         "android.permission.FLASHLIGHT"
+=======
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "permissions": [
+        "android.permission.CAMERA"
+>>>>>>> 4673c9626303d6a918366814b4d8f526a0b83f6a
       ],
       "package": "com.nandinik07.StockSync"
     },
@@ -34,6 +58,7 @@
     },
     "plugins": [
       "expo-sqlite",
+<<<<<<< HEAD
       "expo-font",
       [
         "expo-camera",
@@ -41,6 +66,9 @@
           "cameraPermission": "Allow StockSync to access your camera to scan barcodes and QR codes."
         }
       ]
+=======
+      "expo-font"
+>>>>>>> 4673c9626303d6a918366814b4d8f526a0b83f6a
     ],
     "extra": {
       "eas": {

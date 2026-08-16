@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 📦 StockSync PRO
 
 > **Next-Gen Inventory Management & Barcode Tracking Application**  
@@ -141,3 +142,6 @@ StockSync/
 ## 📄 License
 
 This project is licensed under the MIT License - see the LICENSE file for details.
+=======
+# StockSync
+>>>>>>> 4673c9626303d6a918366814b4d8f526a0b83f6a
